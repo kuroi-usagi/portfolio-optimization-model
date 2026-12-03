@@ -6,7 +6,7 @@
 
 ## Results (sample run)
 
-<img src="portfolio_optimizer/outputs/equity_curve.png" alt="Backtest equity curve" width="49%"> <img src="portfolio_optimizer/outputs/weights_pie.png" alt="Portfolio weights" width="49%">
+<img src="portfolio_optimizer/outputs/equity_curve.png" alt="Walk-forward backtest: growth of $1 for the strategy, an equal-weight portfolio and the SPY benchmark, 2022–2025" width="85%">
 
 | Metric | Value |
 |---|---|
@@ -19,6 +19,8 @@
 | Deflated Sharpe ratio | 0.89 |
 
 The SPA / Reality Check test does **not** show the strategy beating an equal-weight portfolio with statistical significance (p ≈ 0.50), so the results are reported as a sample run, not evidence of an edge. Full dashboard: [`portfolio_dashboard.png`](portfolio_optimizer/outputs/portfolio_dashboard.png).
+
+<img src="portfolio_optimizer/outputs/weights_bar.png" alt="Optimised portfolio weights for 25 holdings, led by VOO 15% and bonds 10%" width="70%">
 
 ## How it works
 
